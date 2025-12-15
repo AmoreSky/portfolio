@@ -158,6 +158,8 @@ window.addEventListener('scroll', () => {
 });
 
 // Typing effect for hero section (optional enhancement)
+// Commented out to keep h1 text visible
+/*
 const heroTitle = document.querySelector('.hero h1');
 if (heroTitle) {
     const text = heroTitle.textContent;
@@ -175,6 +177,7 @@ if (heroTitle) {
     // Uncomment to enable typing effect
     // setTimeout(typeWriter, 500);
 }
+*/
 
 // Add parallax effect to hero section
 window.addEventListener('scroll', () => {
