@@ -339,9 +339,21 @@ section {
 }
 
 /* Skills Section */
+.skills-group {
+    margin-bottom: 2.5rem;
+}
+
+.skills-group>h3 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 1.2rem;
 }
 
@@ -470,6 +482,18 @@ section {
     font-size: 0.74rem;
     color: var(--primary-color);
     font-weight: 600;
+}
+
+.project-note {
+    display: inline-block;
+    margin-top: 0.8rem;
+    padding: 0.3rem 0.6rem;
+    border: 1px solid rgba(61, 90, 128, 0.14);
+    border-radius: 999px;
+    background: rgba(61, 90, 128, 0.05);
+    color: var(--text-light);
+    font-size: 0.68rem;
+    line-height: 1.2;
 }
 
 .projects-footer {
